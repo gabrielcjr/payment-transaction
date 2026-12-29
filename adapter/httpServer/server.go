@@ -6,8 +6,8 @@ import (
 	"log"
 	"net/http"
 
-	"github.com/go-chi/chi"
-	"github.com/go-chi/chi/middleware"
+	"github.com/go-chi/chi/v5"
+	"github.com/go-chi/chi/v5/middleware"
 	"github.com/renatospaka/payment-transaction/adapter/web/controller"
 	// middlewares "github.com/renatospaka/payment-transaction/adapter/web/middleware"
 )
